@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Beli Documentation</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
   <style>
     /* Dark mode palette. Active only when body has the dark-mode class. */
     body.dark-mode {
@@ -106,6 +109,36 @@
       border-color: var(--border) !important;
     }
 
+    /* Top-left brand: "beli" in a serif font close to the logo */
+    .app-name-link {
+      font-family: 'DM Serif Display', Georgia, serif !important;
+      font-size: 30px !important;
+      text-transform: none !important;
+      letter-spacing: 0;
+      color: #1e4d5c !important;
+      text-decoration: none;
+    }
+    body.dark-mode .app-name-link {
+      color: #9fd8e0 !important;
+    }
+
+    /* Previous / next page buttons at the bottom of each page */
+    body.dark-mode .pagination-item {
+      border-color: var(--border) !important;
+      background: var(--bg) !important;
+    }
+    body.dark-mode .pagination-item a,
+    body.dark-mode .pagination-item-title,
+    body.dark-mode .pagination-item-text {
+      color: var(--link) !important;
+    }
+    body.dark-mode .pagination-item small {
+      color: var(--muted) !important;
+    }
+    .pagination-item a {
+      text-decoration: none;
+    }
+
     /* Docsify's sidebar expand/collapse bar (shown on narrow screens) */
     body.dark-mode .sidebar-toggle {
       background: var(--bg) !important;
@@ -166,9 +199,15 @@
 
   <script>
     window.$docsify = {
-      name: 'Beli Docs',
+      name: 'beli',
       loadSidebar: true,
-      homepage: 'README.md'
+      homepage: 'README.md',
+      pagination: {
+        previousText: 'Previous',
+        nextText: 'Next',
+        crossChapter: true,
+        crossChapterText: true
+      }
     }
 
     var toggle = document.getElementById('mode-toggle');
@@ -196,5 +235,6 @@
     });
   </script>
   <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify-pagination/dist/docsify-pagination.min.js"></script>
 </body>
 </html>

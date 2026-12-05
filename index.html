@@ -4,16 +4,43 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Beli Documentation</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <link id="theme" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
 </head>
 <body>
   <div id="app">Loading...</div>
+
+  <button id="mode-toggle" type="button" style="position:fixed;bottom:16px;right:16px;z-index:10;padding:8px 12px;border-radius:6px;border:1px solid #888;cursor:pointer;background:#fff;color:#222;">Dark mode</button>
+
   <script>
     window.$docsify = {
       name: 'Beli Docs',
       loadSidebar: true,
       homepage: 'README.md'
     }
+
+    var LIGHT_THEME = 'https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css';
+    var DARK_THEME = 'https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/dark.css';
+    var themeLink = document.getElementById('theme');
+    var toggle = document.getElementById('mode-toggle');
+
+    function applyTheme(mode) {
+      themeLink.href = mode === 'dark' ? DARK_THEME : LIGHT_THEME;
+      toggle.textContent = mode === 'dark' ? 'Light mode' : 'Dark mode';
+      toggle.style.background = mode === 'dark' ? '#222' : '#fff';
+      toggle.style.color = mode === 'dark' ? '#eee' : '#222';
+      try { localStorage.setItem('beli-docs-theme', mode); } catch (e) {}
+    }
+
+    var saved = null;
+    try { saved = localStorage.getItem('beli-docs-theme'); } catch (e) {}
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var currentMode = saved || (prefersDark ? 'dark' : 'light');
+    applyTheme(currentMode);
+
+    toggle.addEventListener('click', function () {
+      currentMode = currentMode === 'dark' ? 'light' : 'dark';
+      applyTheme(currentMode);
+    });
   </script>
   <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
 </body>

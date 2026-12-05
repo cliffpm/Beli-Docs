@@ -8,4 +8,6 @@
   - [Task Guide](task-guide.md)
 
 - **Reference**
-  - [Reference Guide](beli-reference.md)
+  - [FAQ](faq.md)
+  - [Glossary](glossary.md)
+  - [Scores, Credits, and Perks](scores-credits-perks.md)

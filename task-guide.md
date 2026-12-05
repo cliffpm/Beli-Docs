@@ -74,17 +74,17 @@ Each feature costs one credit. The Reference Guide describes what each feature d
 
 ---
 
-## Introducing Your Eatery to Beli
+# Introducing Your Eatery to Beli
 
 This section is for owners and managers of restaurants, cafés, and bars who want to gain publicity and grow their business by listing their eatery on Beli.
 
 It provides step-by-step tasks for auditing your eatery's public profile, submitting corrections to business information, reviewing diner experiences, and copying your Beli profile link for promotion outside Beli.
 
-### Prerequisites
+## Prerequisites
 
 Install the Beli mobile app and log in to an active account. The tasks in this section require a **verified Beli Business Page**. Verification confirms your documentation and proof of ownership. Each task begins on the **Feed** tab.
 
-### Audit Your Eatery's Public Profile
+## Audit Your Eatery's Public Profile
 
 Before you request any changes, check how your eatery's public profile appears to Beli diners.
 
@@ -92,7 +92,7 @@ Before you request any changes, check how your eatery's public profile appears t
 2. Select your eatery from the dropdown results. Your public profile shows your Average Score from diners, price tier ($ to $$$$), address, popular dish tags, and photos from diner posts.
 3. Scroll through the entire profile and check that every detail is accurate.
 
-### Submit a Correction Request
+## Submit a Correction Request
 
 If your eatery's details are outdated or incorrect, submit a correction request.
 
@@ -101,7 +101,7 @@ If your eatery's details are outdated or incorrect, submit a correction request.
 3. Tap the last option, **Suggest an edit**. Select each detail that is wrong or outdated, then submit your changes.
 4. Beli reviews every submission. Approved changes appear within 24 to 48 hours.
 
-### Review Diners' Experiences
+## Review Diners' Experiences
 
 Use this task to see what diners say about your eatery, from their photos to their scores.
 
@@ -110,7 +110,7 @@ Use this task to see what diners say about your eatery, from their photos to the
 3. Under **Popular dishes**, tap **See all photos** to view customer photos, including menus, popular items, and atmosphere shots.
 4. Scroll to the activity feed at the bottom to read diner notes. Beli shows notes only from diners with public profiles.
 
-### Copy Your Beli Profile Link
+## Copy Your Beli Profile Link
 
 1. Navigate to your public profile through the search bar.
 2. Tap the **Share** button in the top-right corner (a box icon with an upward arrow).

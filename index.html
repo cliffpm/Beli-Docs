@@ -6,86 +6,107 @@
   <title>Beli Documentation</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
   <style>
+    /* Dark mode palette. Active only when body has the dark-mode class. */
+    body.dark-mode {
+      --bg: #262624;
+      --bg-code: #1f1e1d;
+      --text: #e8e6e3;
+      --heading: #ffffff;
+      --link: #8ecbff;
+      --link-hover: #c4e4ff;
+      --border: #44443f;
+      --muted: #b8b5ae;
+    }
 
+    /* Page surfaces */
     body.dark-mode,
     body.dark-mode .sidebar,
     body.dark-mode .content,
     body.dark-mode .markdown-section {
-      background: #000000 !important;
-      color: #e5e5e5 !important;
+      background: var(--bg) !important;
+      color: var(--text) !important;
     }
     body.dark-mode .sidebar {
-      border-right: 1px solid #222222 !important;
+      border-right: 1px solid var(--border) !important;
     }
 
+    /* Sidebar links */
     body.dark-mode .sidebar-nav a,
     body.dark-mode .sidebar-nav li.active > a {
-      color: #8ecbff !important;
+      color: var(--link) !important;
     }
     body.dark-mode .sidebar-nav li.active > a {
       font-weight: 600;
     }
 
+    /* Headings: white, including the anchor links and spans Docsify puts inside them */
     body.dark-mode .markdown-section h1,
     body.dark-mode .markdown-section h2,
     body.dark-mode .markdown-section h3,
     body.dark-mode .markdown-section h4,
     body.dark-mode .markdown-section h5,
     body.dark-mode .markdown-section h6 {
-      color: #ffffff !important;
+      color: var(--heading) !important;
       font-weight: 700 !important;
     }
+    body.dark-mode .markdown-section h1 *,
+    body.dark-mode .markdown-section h2 *,
+    body.dark-mode .markdown-section h3 *,
+    body.dark-mode .markdown-section h4 *,
+    body.dark-mode .markdown-section h5 *,
+    body.dark-mode .markdown-section h6 * {
+      color: var(--heading) !important;
+    }
 
+    /* Bold text */
     body.dark-mode .markdown-section strong,
     body.dark-mode .markdown-section b {
-      color: #ffffff !important;
+      color: var(--heading) !important;
     }
 
+    /* Links */
     body.dark-mode .markdown-section a,
     body.dark-mode .markdown-section a code {
-      color: #8ecbff !important;
+      color: var(--link) !important;
     }
     body.dark-mode .markdown-section a:hover {
-      color: #c4e4ff !important;
+      color: var(--link-hover) !important;
     }
 
+    /* Tables: one background for every cell so no rows look different */
     body.dark-mode .markdown-section table,
     body.dark-mode .markdown-section table tr,
     body.dark-mode .markdown-section table tr:nth-child(2n),
     body.dark-mode .markdown-section table td,
     body.dark-mode .markdown-section table th {
-      background: #000000 !important;
-      color: #e5e5e5 !important;
-      border-color: #2a2a2a !important;
+      background: var(--bg) !important;
+      color: var(--text) !important;
+      border-color: var(--border) !important;
     }
     body.dark-mode .markdown-section table th {
-      color: #ffffff !important;
+      color: var(--heading) !important;
       font-weight: 700 !important;
     }
     body.dark-mode .markdown-section table th strong {
-      color: #ffffff !important;
+      color: var(--heading) !important;
     }
 
+    /* Code, quotes, rules */
     body.dark-mode .markdown-section code,
     body.dark-mode .markdown-section pre {
-      background: #111111 !important;
-      color: #e5e5e5 !important;
+      background: var(--bg-code) !important;
+      color: var(--text) !important;
     }
     body.dark-mode .markdown-section blockquote {
-      background: #000000 !important;
-      color: #bbbbbb !important;
-      border-left-color: #444444 !important;
+      background: var(--bg) !important;
+      color: var(--muted) !important;
+      border-left-color: var(--border) !important;
     }
     body.dark-mode .markdown-section hr {
-      border-color: #222222 !important;
+      border-color: var(--border) !important;
     }
 
-    body.dark-mode #mode-toggle {
-      background: #111111 !important;
-      color: #e5e5e5 !important;
-      border-color: #333333 !important;
-    }
-
+    /* Toggle button, both modes */
     #mode-toggle {
       position: fixed;
       bottom: 16px;
@@ -103,6 +124,11 @@
       justify-content: center;
       padding: 0;
     }
+    body.dark-mode #mode-toggle {
+      background: var(--bg-code) !important;
+      color: var(--text) !important;
+      border-color: var(--border) !important;
+    }
     #mode-toggle svg {
       width: 20px;
       height: 20px;
@@ -118,9 +144,11 @@
   <div id="app">Loading...</div>
 
   <button id="mode-toggle" type="button" aria-label="Switch color theme">
+    <!-- Moon icon, shown in light mode -->
     <svg id="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
       <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
     </svg>
+    <!-- Sun icon, shown in dark mode -->
     <svg id="icon-sun" viewBox="0 0 24 24" aria-hidden="true" style="display:none;">
       <circle cx="12" cy="12" r="4"></circle>
       <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>

@@ -9,5 +9,6 @@
 
 - **Reference**
   - [FAQ](faq.md)
-  - [Glossary](glossary.md)
   - [Scores, Credits, and Perks](scores-credits-perks.md)
+  - [Glossary](glossary.md)
+  

@@ -36,9 +36,10 @@ Beli is a discovery and review app for food. Beli does not process food orders, 
 
 ### The Discovery Feed
 
-The Discovery Feed is the front-end interface that algorithmically streams localized eatery recommendations, trending dishes, and reviews from accounts you follow. It filters eateries based on your current location, your past reviews, and the bookmarks you saved to try in the future. It also shows these recommendations on a visual map, so you can view them by location.
+The Discovery Feed is the front-end interface that algorithmically streams localized eatery recommendations, trending dishes, and reviews from accounts you follow. It filters eateries based on your current location, your past reviews, and the bookmarks you saved to try in the future. It also shows these recommendations on a visual map, so you can view them by location, and also what is nearby.
 
-> **Figure 1 (to add):** Annotated screenshot of the Discovery Feed.
+<img src="images/discover-feed-and-map.png" width="280">
+Beli's discovery feed and interactive map showing what is nearby. You can change the filter tags as well based on city, cuisine, etc.
 
 ### Beli Score
 
@@ -69,7 +70,8 @@ This document is for **eatery owners and managers**, who want to establish a pre
 
 A Beli Business Page is a public storefront profile that allows eatery owners to manage operational data and oversee customer ratings and reviews. The public view shows diners images from other Beli users, menu photos, operating hours, and price tier. A verified owner also gets a back-end dashboard that summarizes diner reviews and photos into performance metrics for the eatery.
 
-> **Figure 2 (to add):** Annotated screenshot of a Beli Business Page header.
+<img src="images/owner-profile-audit.png" width="280">
+Beli Business Page that diners will see
 
 ## Beli Business Page Functionality and Limitations
 

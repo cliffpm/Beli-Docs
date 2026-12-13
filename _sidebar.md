@@ -1,11 +1,14 @@
 - **Home**
   - [Start Here](README.md)
 
-- **Concepts**
-  - [Conceptual Overview](conceptual-overview.md)
+- **Conceptual Overview**
+  - [For Diners](conceptual-overview-diners.md)
+  - [For Owners](conceptual-overview-owners.md)
 
 - **Tasks**
-  - [Task Guide](task-guide.md)
+  - [For Diners](task-guide-diners.md)
+  - [For Owners](task-guide-owners.md)
+
 
 - **Reference**
   - [FAQ](faq.md)

@@ -15,12 +15,19 @@ Install the Beli app from the App Store (iOS) or Google Play (Android), then log
 **Goal:** Add an eatery to your Been list and get a personalized Beli score for it.
 
 1. Tap the **+ (plus)** icon labeled **Search** in the bottom center of the navigation bar.
+
+
    <img src = "images/search_bar.png" alt = "Search Bar" width = "280">
+
+
    **Result:** Search button in navigation bar
 2. Type the eatery's name, then select the matching venue from the dropdown list.
 3. Tap the **+ (plus)** icon to the right of the eatery's name.
 4. Tap the category dropdown and choose **I liked it!** (green), **It was fine** (yellow), or **I didn't like it** (red).
+
+
    <img src="images/ranking.png" alt="Choosing rating between the three choices" width="280">
+
 
    **Result:** Option to choose between the three ratings
 
@@ -80,12 +87,19 @@ You don't need to search for the eatery when you bookmark from a friend's post.
 **Note:** The Order and Reserve now buttons work only for eateries that support Grubhub or Resy. Beli does not place the order or reservation itself.
 
 1. On the **Feed** tab, tap **Order** or **Reserve now** below the search bar.
+
+
    <img src = "images/order_reserve_button.png" width = "280">
    **Result:** The order and reserve buttons on the home screen
 
+
 2. Beli opens the eatery's page on Grubhub (for Order) or Resy (for Reserve now).
 3. Complete your order or reservation on that site.
+
+
    <img src ="images/reservation_page.png" width = "280">
+
+
    **Result:** Page to fill out your information and complete your reservation
 
 
@@ -98,10 +112,14 @@ You don't need to search for the eatery when you bookmark from a friend's post.
 
 1. Tap your **profile** icon in the bottom-right corner of the navigation bar.
 2. Tap the **Menu** button (three horizontal lines), then tap **Unlock Features** (the giftbox icon).
+
    <img src ="images/gift.png" width = "280">
+
    **Result:** Unlock Features tab to view invite-exclusive features
 3. Tap **Invite friends** at the bottom of the overview.
+
    <img src="images/unlock-features-screen.png" alt="Unlock Features screen showing credits and the list of features" width="280">
+
 
    **Result:** You receive one credit for each friend who creates an account. Each feature costs one credit. The [Reference Guide](beli-reference.md) lists what each feature does.
 

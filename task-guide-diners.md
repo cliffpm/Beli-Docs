@@ -57,7 +57,7 @@ You don't need to search for the eatery when you bookmark from a friend's post.
 
 1. On the **Feed** tab, tap the **Bookmark** icon on your friend's post.
 2. Select a category.
-3. Optional: complete step 4 above to add details.
+3. Optional: add reservation notifications (available only for eateries that support reservations), tags, and other details.
 
 <img src="images/feed-friend-post-bookmark.png" alt="Friend's post on the Feed with the Bookmark icon at the bottom right" width="280">
 

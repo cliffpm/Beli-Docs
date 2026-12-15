@@ -10,6 +10,7 @@ This documentation set has three main parts:
 - **Task Guide:**
     - **[For Diners](task-guide-diners.md):** Step-by-step instructions for ranking an eatery, bookmarking, inviting friends, and managing an eatery's profile.
     - **[For Owners](task-guide-owners.md):** Step-by-step instructions for editing your storefront profile, reviewing diner's feedback, and sharing your Beli storefront link to promote on other platforms
-- **[FAQ](faq.md):** Frequently asked questions about Beli for both diners and owners.
-- **[Scores, Credits, and Perks](scores-credits-perks.md):** An overview of different scores on Beli and invite-exclusive perks.
-- **[Reference Guide](glossary.md):** Screens, scores, perks, and limits, for quick lookup for both diners and owners.
+- **Reference:**  
+    - **[FAQ](faq.md):** Frequently asked questions about Beli for both diners and owners.
+    - **[Scores, Credits, and Perks](scores-credits-perks.md):** An overview of different scores on Beli and invite-exclusive perks.
+    - **[Reference Guide](glossary.md):** Screens, scores, perks, and limits, for quick lookup for both diners and owners.

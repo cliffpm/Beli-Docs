@@ -14,3 +14,5 @@ This documentation set has three main parts:
     - **[FAQ](faq.md):** Frequently asked questions about Beli for both diners and owners.
     - **[Scores, Credits, and Perks](scores-credits-perks.md):** An overview of different scores on Beli and invite-exclusive perks.
     - **[Reference Guide](glossary.md):** Screens, scores, perks, and limits, for quick lookup for both diners and owners.
+
+Contact [cliffpm@uw.edu](mailto:cliffpm@uw.edu) / [cliffpmdev@gmail.com](mailto:cliffpmdev@gmail.com) for any questions.

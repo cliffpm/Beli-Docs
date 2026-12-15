@@ -13,12 +13,13 @@
 
 
    **Result:** Search button in navigation bar
+
 2. Select your eatery from the dropdown results.
 3. Scroll through the entire profile and check that every detail is accurate.
 
-<img src="images/owner-profile-audit.png" alt="Public profile showing the Scores, price tier, address, and popular dishes" width="280">
+   <img src="images/owner-profile-audit.png" alt="Public profile showing the Scores, price tier, address, and popular dishes" width="280">
 
-**Result:** You have reviewed every detail on your public profile.
+   **Result:** You have reviewed every detail on your public profile.
 
 ---
 
@@ -32,7 +33,6 @@
 
 
    <img src ="images/three_dots.png" width = "280">
-
 
    **Result:** Clicking on **Additional Options** (the three dots) on the top right corner brings you to the option to **Suggest an edit**
 
@@ -55,7 +55,7 @@
 
 4. Scroll to the activity feed at the bottom to read diner notes. Beli shows notes only from diners with public profiles.
    
-   
+
    <img src = "images/user_reviews.png" width ="280">
 
 
@@ -71,6 +71,6 @@
 2. Tap the **Share** button in the top-right corner (a box icon with an upward arrow).
 3. Copy the link to your Beli profile. Use it to promote your eatery on other social media.
 
-<img src="images/owner-share-link.png" alt="Public profile with the Share icon at the top right" width="280">
+   <img src="images/owner-share-link.png" alt="Public profile with the Share icon at the top right" width="280">
 
-**Result:** Your Beli profile link is copied and ready to share.
+   **Result:** Your Beli profile link is copied and ready to share.

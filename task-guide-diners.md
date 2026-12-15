@@ -19,27 +19,29 @@ Install the Beli app from the App Store (iOS) or Google Play (Android), then log
 
    <img src = "images/search_bar.png" alt = "Search Bar" width = "280">
 
-
    **Result:** Search button in navigation bar
+
 2. Type the eatery's name, then select the matching venue from the dropdown list.
+
 3. Tap the **+ (plus)** icon to the right of the eatery's name.
+
 4. Tap the category dropdown and choose **I liked it!** (green), **It was fine** (yellow), or **I didn't like it** (red).
 
-
    <img src="images/ranking.png" alt="Choosing rating between the three choices" width="280">
-
 
    **Result:** Option to choose between the three ratings
 
 5. Fill in any visit details you want, including friends you went with, labels, notes, your favorite dish, photos, and the visit date.
+
 6. Tap **Okay** at the bottom of the details screens. If you have ranked a similar eatery before, Beli asks you to choose between the two.
+
 7. Rank each eatery Beli shows you.
 
 > **Tip:** During step 7, tap **Undo** to reverse your last choice, **Too tough** if you can't decide between the two, or **Skip** to move past the comparison.
 
-<img src="images/ranking-choice-screen.png" alt="Choosing a category, and comparing two eateries with Undo, Too tough, and Skip buttons" width="280">
+   <img src="images/ranking-choice-screen.png" alt="Choosing a category, and comparing two eateries with Undo, Too tough, and Skip buttons" width="280">
 
-**Result:** Beli displays your personalized Beli score for the eatery after comparing previous similar reviews.
+   **Result:** Beli displays your personalized Beli score for the eatery after comparing previous similar reviews.
 
 ---
 
@@ -52,9 +54,9 @@ Install the Beli app from the App Store (iOS) or Google Play (Android), then log
 
 3. To the right of the eatery's name, tap the **Bookmark** ribbon icon, then select a category.
 
-<img src="images/bookmark_final.png" alt="Eatery profile with the Bookmark ribbon icon to the right of the name" width="280">
+   <img src="images/bookmark_final.png" alt="Eatery profile with the Bookmark ribbon icon to the right of the name" width="280">
 
-**Result:** The eatery is saved to the category you chose.
+   **Result:** The eatery is saved to the category you chose.
 
 4. Optional: add reservation notifications (available only for eateries that support reservations), tags, and other details.
 
@@ -65,17 +67,19 @@ Install the Beli app from the App Store (iOS) or Google Play (Android), then log
 You don't need to search for the eatery when you bookmark from a friend's post.
 
 1. On the **Feed** tab, tap the **Bookmark** icon on your friend's post.
+
    <img src="images/feed-friend-post-bookmark.png" alt="Friend's post on the Feed with the Bookmark icon at the bottom right" width="280">
 
    **Result:** The eatery is saved to the category you chose.
    
 
 2. Select a category.
+
    <img src="images/bookmark_friends.png" alt="Settings for bookmark" width="280">
 
    **Result:** Selecting specifications (reservation notifications, type of eatery, notes) before adding bookmark.
-3. Optional: add reservation notifications (available only for eateries that support reservations), tags, and other details.
 
+3. Optional: add reservation notifications (available only for eateries that support reservations), tags, and other details.
 
 
 ---
@@ -116,10 +120,10 @@ You don't need to search for the eatery when you bookmark from a friend's post.
    <img src ="images/gift.png" width = "280">
 
    **Result:** Unlock Features tab to view invite-exclusive features
+   
 3. Tap **Invite friends** at the bottom of the overview.
 
    <img src="images/unlock-features-screen.png" alt="Unlock Features screen showing credits and the list of features" width="280">
-
 
    **Result:** You receive one credit for each friend who creates an account. Each feature costs one credit. The [Reference Guide](beli-reference.md) lists what each feature does.
 

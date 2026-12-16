@@ -7,13 +7,6 @@
 **Goal:** Check how your eatery appears to Beli diners before you request any changes.
 
 1. Tap the **+ (plus)** icon labeled **Search** below the navigation bar. Enter your eatery's name and city.
-
-
-   <img src = "images/search_bar.png" alt = "Search Bar" width = "280">
-
-
-   **Result:** Search button in navigation bar
-
 2. Select your eatery from the dropdown results.
 3. Scroll through the entire profile and check that every detail is accurate.
 
@@ -47,19 +40,9 @@
 1. Navigate to your public profile through the search bar.
 2. Under **Scores**, check your **Average Score**. This is the cumulative average across all Beli diners who visited and posted about your eatery.
 3. Under **Popular dishes**, tap **See all photos** to view customer photos, including menus, popular items, and atmosphere shots.
-
-   <img src = "images/avg_score.jpg" width = "280">
-
-
-   **Result:** The **Average Score** is shown below the **Scores** section along with photos under **Popular dishes**.
-
 4. Scroll to the activity feed at the bottom to read diner notes. Beli shows notes only from diners with public profiles.
-   
 
-   <img src = "images/user_reviews.png" width ="280">
-
-
-   **Result:** The public posts from Beli users who have rated the eatery.
+**Result:** You have seen your average score, your customer photos, and recent diner notes.
 
 ---
 

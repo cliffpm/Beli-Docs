@@ -3,6 +3,11 @@
 **Goal:** Add an eatery to your Been list and get a personalized Beli score for it.
 
 1. Tap the **+ (plus)** icon labeled **Search** in the bottom center of the navigation bar.
+
+   <img src="images/search_bar.png" alt="Search button in the navigation bar" width="280">
+
+   **Result:** The Search button is in the navigation bar.
+
 2. Type the eatery's name, then select the matching venue from the dropdown list.
 3. Tap the **+ (plus)** icon to the right of the eatery's name.
 4. Tap the category dropdown and choose **I liked it!** (green), **It was fine** (yellow), or **I didn't like it** (red).

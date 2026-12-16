@@ -4,6 +4,11 @@
 
 1. Tap your **profile** icon in the bottom-right corner of the navigation bar.
 2. Tap the **Menu** button (three horizontal lines), then tap **Unlock Features** (the giftbox icon).
+
+   <img src="images/gift.png" alt="Menu with Unlock Features highlighted" width="280">
+
+   **Result:** The menu shows the Unlock Features option.
+
 3. Tap **Invite friends** at the bottom of the overview.
 4. Scroll through your contacts and tap the blue **Add** button next to each person you want to invite. Beli sends that person your personal referral link.
 5. After an invitee creates a Beli account, return to **Unlock Features** and tap **Unlock** next to the feature you want.

@@ -22,14 +22,12 @@
 
 1. Navigate to your public profile through the search bar.
 2. Tap **Additional Options** (the three dots) in the top-right corner.
-3. Tap the last option, **Suggest an edit**. Select each detail that is wrong or outdated, then submit your changes.
+3. Tap the last option, **Suggest an edit**. Select each detail that is wrong or outdated, then submit your changes. Approved changes appear within 24 to 48 hours.
 
 
    <img src ="images/three_dots.png" width = "280">
 
-   **Result:** Clicking on **Additional Options** (the three dots) on the top right corner brings you to the option to **Suggest an edit**
-
-**Result:** Beli reviews your submission. Approved changes appear within 24 to 48 hours.
+   **Result:** Clicking on **Additional Options** (the three dots) on the top right corner brings you to the option to **Suggest an edit**. 
 
 ---
 

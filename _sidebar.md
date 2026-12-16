@@ -11,7 +11,7 @@
 
 
 - **Reference**
-  - [FAQ](faq.md)
+  - [Frequently Asked Questions](faq.md)
   - [Scores, Credits, and Perks](scores-credits-perks.md)
   - [Glossary](glossary.md)
   

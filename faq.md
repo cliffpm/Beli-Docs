@@ -17,6 +17,7 @@ Location permission for the Discovery Feed and map, and an internet connection t
 ### What do the three ranking choices mean?
 
 <img src = "images/ranking.png" width = "280">
+The three ranking choices.
 
 - **I liked it!** (green): a positive experience
 - **It was fine** (yellow): an average experience

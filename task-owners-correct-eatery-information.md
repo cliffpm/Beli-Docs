@@ -9,6 +9,7 @@
 3. Tap the last option, **Suggest an edit**. 
 
    <img src="images/three_dots.png" alt="Additional Options menu" width="280">
+   **Result:** Clicking **Additional Options** brings you to the tab to click **Suggest an edit**.
 
 4. Select each detail that is wrong or outdated, then submit your changes. 
 

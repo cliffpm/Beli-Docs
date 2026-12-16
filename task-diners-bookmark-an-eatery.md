@@ -25,7 +25,7 @@ You don't need to search for the eatery when you bookmark from a friend's post.
 
    **Result:** You can choose bookmark details before saving the eatery.
 
-3. Optional: complete step 4 above to add details.
+3. Optional: add reservation notifications (available only for eateries that support reservations), tags, and other details.
 
    <img src="images/feed-friend-post-bookmark.png" alt="Friend's post on the Feed with the Bookmark icon at the bottom right" width="280">
 

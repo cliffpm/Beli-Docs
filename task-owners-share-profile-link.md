@@ -1,6 +1,6 @@
 # Share Your Beli Profile Link
 
-> **Requires:** A verified Beli Business Page. Verification confirms your documentation and proof of ownership.
+
 
 **Goal:** Copy your Beli profile link to promote your eatery outside Beli.
 

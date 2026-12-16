@@ -8,7 +8,7 @@
 
    <img src="images/bookmark_final.png" alt="Eatery profile with the Bookmark ribbon icon to the right of the name" width="280">
 
-   <img src="images/eatery-profile-bookmark.png" alt="Eatery profile with an arrow pointing to the Bookmark ribbon icon" width="280">
+ 
 
    **Result:** The eatery is saved to the category you chose.
 

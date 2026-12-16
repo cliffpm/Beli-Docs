@@ -16,6 +16,8 @@ Location permission for the Discovery Feed and map, and an internet connection t
 
 ### What do the three ranking choices mean?
 
+<img src = "images/ranking.png" width = "280">
+
 - **I liked it!** (green): a positive experience
 - **It was fine** (yellow): an average experience
 - **I didn't like it** (red): a negative experience

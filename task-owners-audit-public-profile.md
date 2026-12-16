@@ -1,6 +1,6 @@
 # Audit Your Eatery's Public Profile
 
-> **Requires:** A verified Beli Business Page. Verification confirms your documentation and proof of ownership.
+
 
 **Goal:** Check how your eatery appears to Beli diners before you request any changes.
 

@@ -1,6 +1,6 @@
 # Review Diner Feedback
 
-> **Requires:** A verified Beli Business Page. Verification confirms your documentation and proof of ownership.
+
 
 **Goal:** See what diners say about your eatery, including their photos, scores, and notes.
 
@@ -17,5 +17,3 @@
    <img src="images/user_reviews.png" alt="Diner activity feed showing public reviews and notes" width="280">
 
    **Result:** You can read public posts from Beli diners who reviewed the eatery.
-
-**Result:** You have seen your average score, your customer photos, and recent diner notes.

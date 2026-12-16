@@ -1,6 +1,6 @@
 # Scores, Credits, and Perks Reference
 
-Lookup tables for scores and unlock features. For how to earn and spend credits, see the [Task Guide](task-guide.md).
+Lookup tables for scores and unlock features. For how to earn and spend credits, see [Invite Friends to Unlock Features](task-diners-invite-friends.md).
 
 ---
 

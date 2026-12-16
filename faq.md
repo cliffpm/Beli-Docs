@@ -1,6 +1,6 @@
 # Beli FAQ
 
-Quick answers for diners and eatery owners. For step-by-step instructions, see the [Task Guide](task-guide.md). For term definitions, see the [Glossary](glossary.md).
+Quick answers for diners and eatery owners. For step-by-step instructions, see [Diner Tasks](task-guide-diners.md) and [Eatery Owner Tasks](task-guide-owners.md). For term definitions, see the [Glossary](glossary.md).
 
 ---
 
